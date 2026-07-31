@@ -1,0 +1,33 @@
+<!-- static/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Agent</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="chat-container">
+        <header>
+            <h1>🤖 Support Agent</h1>
+            <span id="thread-id">Session: ...</span>
+        </header>
+        <div id="chat-box">
+            <!-- Messages will be injected here -->
+        </div>
+        <div id="input-area">
+            <input type="text" id="user-input" placeholder="Type your question..." autofocus>
+            <button id="send-btn">Send</button>
+        </div>
+        <!-- <div id="debug-panel" style="display:none;">
+            <hr>
+            <pre id="debug-output"></pre>
+        </div>
+        <div style="padding: 8px 16px; text-align: right;">
+            <button id="toggle-debug" style="background:none;border:none;color:#007bff;cursor:pointer;font-size:0.8rem;">🔍 Debug</button>
+        </div> -->
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

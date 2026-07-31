@@ -1,0 +1,14 @@
+langgraph 
+langchain
+langchain-openai
+python-dotenv
+langsmith
+# langchain
+langchain_community
+# langchain-openai
+langchain-google-genai
+langchain-groq
+python-dotenv
+langchain_tavily
+fastapi
+uvicorn
